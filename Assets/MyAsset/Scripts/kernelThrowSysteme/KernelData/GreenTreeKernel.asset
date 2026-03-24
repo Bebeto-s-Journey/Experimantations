@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fd789a1296cd994a9dd762dc06c04be, type: 3}
+  m_Name: GreenTreeKernel
+  m_EditorClassIdentifier: Assembly-CSharp::Inventory.TreeKernel
+  Id: GreenTree
+  totaleCollected: 1
+  kernelToLaunch: {fileID: 848174893138110865, guid: 3d29f2726e5d0a6489c13ebca8ad16a8, type: 3}
+  plateformTree: {fileID: 3029904259450319476, guid: ccacd168cf3231b43a6c9ea0097c9d48, type: 3}
